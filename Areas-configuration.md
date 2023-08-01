@@ -32,6 +32,7 @@
         Global: false
         Time: 200
 **Whether the area should use the global interval (set in config.yml) or use its own interval (time).
+
 Note that the _Time_ must be specified in milliseconds.**
 
     AutoReload:
