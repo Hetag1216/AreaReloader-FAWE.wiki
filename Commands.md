@@ -1,13 +1,13 @@
 ### General command
-/ar
+`/ar`
 - Shows plugin's help lines.
 ***
 ### Help 
-/ar help "Command"
+`/ar help "Command"`
 - Shows a list of all available commands or the description and proper usage of one when specified.
 ***
 ### Version
-/ar version
+`/ar version`
 - Shows the current plugin's version and specifics.
 ***
 ### Create 
