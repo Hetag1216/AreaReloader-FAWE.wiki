@@ -11,7 +11,7 @@
 - Shows the current plugin's version and specifics.
 ***
 ### Create 
-/ar create "Area" "CopyEntities" "CopyBiomes"
+`/ar create "Area" "CopyEntities" "CopyBiomes"`
 - Creates a new copy of the selected area.
 
 `CopyEntities`
@@ -25,39 +25,39 @@ If so, in case the terrain's biome would be updated, the area would still keep i
 **Only true/false values are acceptable!**
 ***
 ### Load
-/ar load "Area"
+`/ar load "Area"`
 - Loads an existing area.
 ***
 ### Delete
-/ar delete "Area"
+`/ar delete "Area"`
 - Deletes an existing area.
 ***
 ### List
-/ar list 
+`/ar list `
 - Lists all existing areas.
 ***
 ### Hook
-/ar hook
+`/ar hook`
 - Shows a help interface for the plugin's hooks and dependencies.
 ***
 ### Information
-/ar info "Area"
+`/ar info "Area"`
 - Shows information about a specific existing area.
 ***
 ### Reload
-/ar reload
+`/ar reload`
 - Reloads AreaReloader plugin.
 ***
 ### Display
-/ar display "Area"
+`/ar display "Area"`
 - Displays the corners of the specified area via particles or blocks.
 ***
 ### Cancel 
-/ar cancel "Area | ALL"
+`/ar cancel "Area | ALL"`
 - Stops the area loading for the specified area or all areas.
 ***
 ### Location 
-/ar location "Area" "set | teleport"
+`/ar location "Area" "set | teleport"`
 - Sets a safe location for players to be teleported to when an area loads.
 - Teleports yourself to the created safe location for the area.
 ***
