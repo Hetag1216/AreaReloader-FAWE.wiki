@@ -1,36 +1,36 @@
-### areareloader.command.help
-- Gives access to the /ar help command
+### Help command
+`areareloader.command.help`
 ***
-### areareloader.command.version
-- Gives access to the /ar version command
+### Version command
+`areareloader.command.version`
 ***
-### areareloader.command.create
-- Gives access to the /ar create command
+### Create command
+`areareloader.command.create`
 ***
-### areareloader.command.load
-- Gives access to the /ar load command
+### Load command
+`areareloader.command.load`
 ***
-### areareloader.command.delete
-- Gives access to the /ar delete command
+### Delete command
+`areareloader.command.delete`
 ***
-### areareloader.command.list
-- Gives access to the /ar list command
+### List command
+`areareloader.command.list`
 ***
-### areareloader.command.hook
-- Gives access to the /ar hook command
+### Hook command
+`areareloader.command.hook`
 ***
-### areareloader.command.info
-- Gives access to the /ar info command
+### Information command
+`areareloader.command.info`
 ***
-### areareloader.command.reload
-- Gives access to the /ar reload command
+### Reload command
+`areareloader.command.reload`
 ***
-### reareloader.command.cancel
-- Gives access to the /ar cancel command
+### Cancel command
+`reareloader.command.cancel`
 ***
-### reareloader.command.location
-- Gives access to the /ar location command
+### Location command
+`reareloader.command.location`
 ***
-### areareloader.command.admin
-- Gives access to all commands
+### All permissions
+`areareloader.command.admin`
 ***
