@@ -1,14 +1,17 @@
-### /ar
+### General command
+/ar
 - Shows plugin's help lines.
 ***
-### /ar help <Command>
+### Help 
+/ar help "Command"
 - Shows a list of all available commands or the description and proper usage of one when specified.
 ***
-### /ar version
+### Version
+/ar version
 - Shows the current plugin's version and specifics.
 ***
 ### Create 
-/ar create «Area» «CopyEntities» «CopyBiomes»
+/ar create "Area" "CopyEntities" "CopyBiomes"
 - Creates a new copy of the selected area.
 
 `CopyEntities`
@@ -21,31 +24,40 @@ This will decide whether or not the area's biome should be saved.
 If so, in case the terrain's biome would be updated, the area would still keep its unique biome saved at the time of creation when being loaded.
 **Only true/false values are acceptable!**
 ***
-### /ar load <AreaName>
+### Load
+/ar load "Area"
 - Loads an existing area.
 ***
-### /ar delete <AreaName>
+### Delete
+/ar delete "Area"
 - Deletes an existing area.
 ***
-### /ar list 
+### List
+/ar list 
 - Lists all existing areas.
 ***
-### /ar hook
+### Hook
+/ar hook
 - Shows a help interface for the plugin's hooks and dependencies.
 ***
-### /ar info <AreaName>
+### Information
+/ar info "Area"
 - Shows information about a specific existing area.
 ***
-### /ar reload
+### Reload
+/ar reload
 - Reloads AreaReloader plugin.
 ***
-### /ar display <AreaName>
+### Display
+/ar display "Area"
 - Displays the corners of the specified area via particles or blocks.
 ***
-### /ar cancel <AreaName | ALL>
+### Cancel 
+/ar cancel "Area | ALL"
 - Stops the area loading for the specified area or all areas.
 ***
-### /ar location <AreaName> <set | teleport>
+### Location 
+/ar location "Area" "set | teleport"
 - Sets a safe location for players to be teleported to when an area loads.
 - Teleports yourself to the created safe location for the area.
 ***
