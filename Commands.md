@@ -7,8 +7,8 @@
 ### /ar version
 - Shows the current plugin's version and specifics.
 ***
-### /ar create <AreaName> <CopyEntities> <CopyBiomes>
-/ar create <AreaName> <CopyEntities> <CopyBiomes>
+### Create 
+/ar create «Area» «CopyEntities» «CopyBiomes»
 - Creates a new copy of the selected area.
 
 `CopyEntities`
