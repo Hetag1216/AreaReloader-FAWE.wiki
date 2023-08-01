@@ -14,6 +14,7 @@
 This will decide whether or not entities inside the selected area should be saved.
 If so, whenever the area is loaded, entities saved at the time of creation will be respawned.
 **Only true/false values are acceptable!**
+
 `CopyBiomes`
 This will decide whether or not the area's biome should be saved.
 If so, in case the terrain's biome would be updated, the area would still keep its unique biome saved at the time of creation when being loaded.
