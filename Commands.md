@@ -1,4 +1,4 @@
-# `/ar`
+### /ar
 - Shows plugin's help lines.
 ***
 `/ar help <Command> `
