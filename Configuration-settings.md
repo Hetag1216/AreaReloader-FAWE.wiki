@@ -47,7 +47,7 @@ This is a simple announcer to invite server owners to contribute and support the
     Notify:
       Admins: true
       Console: true
-**Whether or not admins and/or console should be notified when an area automatically reloads.
+**Whether or not admins and/or console should be notified when an area automatically reloads.**
 
 ***
 ### Config:
