@@ -42,7 +42,7 @@
 
     SafeLocation:
       Enabled: true
-      World: world
+      World: overworld
 **Auto created fields when a safe location is set.**
 
       X: 282
