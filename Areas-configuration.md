@@ -39,3 +39,19 @@
       Enabled: false
       Time: 200000
 **Manages the auto loading of this area, customising whether or not it should automatically reload after its given _Time_.**
+
+    SafeLocation:
+      Enabled: true
+      World: world
+**Auto created fields when a safe location is set.**
+
+      X: 282
+      Y: 62
+      Z: -160
+**Coordinates of the safe location.**
+
+      Settings:
+        Speed: 5
+        Interval: 1000
+**Speed defines how many sections of the area should be analysed for the teleportation per interval tick.**
+**Interval defines the waiting time before progressing the fetching process.**
